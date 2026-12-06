@@ -6,4 +6,4 @@ def read_markdown_file(file):
     """
     return Path(file).read_text()
 
-st.markdown(read_markdown_file("user_manual.md"))
+st.markdown(read_markdown_file("README.md"))
